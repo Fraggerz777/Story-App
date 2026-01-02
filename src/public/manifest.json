@@ -1,0 +1,91 @@
+{
+  "id": "/dist/?source=pwa",
+  "name": "Story App",
+  "short_name": "StoryApp",
+  "description": "Aplikasi untuk menambahkan dan melihat story di sekitar Anda.",
+  "start_url": "/dist/index.html?source=pwa#/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b6cff",
+  "orientation": "portrait-primary",
+
+  "icons": [
+    {
+      "src": "images/icons/icon-x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icons/icon-x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "images/login.png",
+      "sizes": "1919x875",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "images/storylist.png",
+      "sizes": "1919x872",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "images/create.png",
+      "sizes": "1919x880",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "images/login_phone.png",
+      "sizes": "434x760",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "images/story_phone.png",
+      "sizes": "433x765",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "images/new_phone.png",
+      "sizes": "431x765",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+
+  "shortcuts": [
+    {
+      "name": "Tambah Story",
+      "short_name": "Tambah",
+      "url": "/dist/index.html?source=pwa#/new",
+      "icons": [
+        {
+          "src": "images/icons/add-x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Lihat Story",
+      "short_name": "Story",
+      "url": "/dist/index.html?source=pwa#/stories",
+      "icons": [
+        {
+          "src": "images/icons/icon-x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
